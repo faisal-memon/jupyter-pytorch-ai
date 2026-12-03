@@ -20,7 +20,7 @@ copied into the `Dockerfile` as the default value for `ARG BASE_TAG`.
 Current base image:
 
 ```text
-quay.io/jupyter/pytorch-notebook:2026-11-23
+quay.io/jupyter/pytorch-notebook:2026-12-03
 ```
 
 Published image target:
